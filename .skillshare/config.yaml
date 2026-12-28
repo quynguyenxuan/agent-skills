@@ -18,3 +18,15 @@ skills:
   - name: ponytail
     source: github.com/DietrichGebert/ponytail/skills/ponytail
     branch: v5.4.0
+  - name: mygo-skills
+    source: github.com/egoist/mygo/cmd/mygo/template/shared/.agents/skills/mygo-skills
+    branch: v1.0.0-beta.17
+  - name: mygo-maintenance
+    source: github.com/egoist/mygo/cmd/mygo/skills/maintenance
+    branch: v1.0.0-beta.17
+  - name: mygo-native-modules
+    source: github.com/egoist/mygo/cmd/mygo/skills/native-modules
+    branch: v1.0.0-beta.17
+  - name: mygo-automation
+    source: github.com/egoist/mygo/cmd/mygo/skills/automation
+    branch: v1.0.0-beta.17

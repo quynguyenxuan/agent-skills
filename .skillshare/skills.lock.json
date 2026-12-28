@@ -6,6 +6,26 @@
       "commit": "0e1a11e3f501388468b5d9949534f95a45dbb554",
       "tree_hash": "7002f5f41db7b5c3d577d25bdd5ef75a49e891d0"
     },
+    "mygo-automation": {
+      "source": "github.com/egoist/mygo/cmd/mygo/skills/automation",
+      "commit": "a50dce03bec3565d10d4550e736e162928b959e5",
+      "tree_hash": "71d3f03a5d1b553a77ca90ec431148184def7cd7"
+    },
+    "mygo-maintenance": {
+      "source": "github.com/egoist/mygo/cmd/mygo/skills/maintenance",
+      "commit": "a50dce03bec3565d10d4550e736e162928b959e5",
+      "tree_hash": "a6ff86f5c527fa306208aba687941d3602d17c3c"
+    },
+    "mygo-native-modules": {
+      "source": "github.com/egoist/mygo/cmd/mygo/skills/native-modules",
+      "commit": "a50dce03bec3565d10d4550e736e162928b959e5",
+      "tree_hash": "4bdaf38c8b8f66b3f458aad0c5e1c73a2118e001"
+    },
+    "mygo-skills": {
+      "source": "github.com/egoist/mygo/cmd/mygo/template/shared/.agents/skills/mygo-skills",
+      "commit": "a50dce03bec3565d10d4550e736e162928b959e5",
+      "tree_hash": "ee2da3db888d1a9879e9c99f5a316184d8e4df68"
+    },
     "ponytail": {
       "source": "github.com/DietrichGebert/ponytail/skills/ponytail",
       "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
