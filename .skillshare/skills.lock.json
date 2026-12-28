@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "impeccable": {
+      "source": "github.com/pbakaus/impeccable/.opencode/skills/impeccable",
+      "commit": "0e1a11e3f501388468b5d9949534f95a45dbb554",
+      "tree_hash": "7002f5f41db7b5c3d577d25bdd5ef75a49e891d0"
+    },
+    "ponytail": {
+      "source": "github.com/DietrichGebert/ponytail/skills/ponytail",
+      "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+      "tree_hash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d"
+    },
+    "rust-anything": {
+      "source": "github.com/erkamyaman/rust-anything/skills/rust-anything",
+      "commit": "a4fd281ef4b6952a4d0eba665ef8a6a3c2edf72e",
+      "tree_hash": "2cc438c57fa388d38b173fc65eff826117700d55"
+    }
+  }
+}

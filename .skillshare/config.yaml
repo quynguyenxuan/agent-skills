@@ -7,3 +7,14 @@ targets:
   - name: opencode
     skills:
       mode: merge
+
+skills:
+  - name: impeccable
+    source: github.com/pbakaus/impeccable/.opencode/skills/impeccable
+    branch: skill-v4.13.22
+  - name: rust-anything
+    source: github.com/erkamyaman/rust-anything/skills/rust-anything
+    branch: v6.4.1
+  - name: ponytail
+    source: github.com/DietrichGebert/ponytail/skills/ponytail
+    branch: v5.4.0
